@@ -1,0 +1,6 @@
+*.pth
+__pycache__/
+.gitignore
+*.mp4
+*.mp3
+*.pt
